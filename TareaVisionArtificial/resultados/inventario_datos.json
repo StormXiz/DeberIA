@@ -1,0 +1,17 @@
+{
+  "conteo_por_clase": {
+    "plastico": 62,
+    "papel_carton": 50,
+    "organico": 32,
+    "no_reciclable": 44
+  },
+  "split": {
+    "train": 130,
+    "val": 26,
+    "test": 32
+  },
+  "semilla": 42,
+  "avisos": [
+    "Revisión ética pendiente de hacer a mano: ninguna foto debe mostrar rostros identificables. Si aparecen, recorta o difumina antes de entrenar, y deja constancia en el registro de consentimiento."
+  ]
+}

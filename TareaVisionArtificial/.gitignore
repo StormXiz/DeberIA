@@ -1,0 +1,23 @@
+# Checkpoints: pesan decenas de MB y se regeneran corriendo entrenar.py
+modelos/*.pt
+
+# Fotos del equipo. No suben al repositorio: pueden contener personas y el
+# consentimiento no cubre publicarlas. Se ignoran las imágenes una por una en
+# vez de la carpeta entera, para que la estructura de clases siga siendo visible
+# y cualquiera sepa dónde poner sus fotos.
+datos/**/*.jpg
+datos/**/*.jpeg
+datos/**/*.png
+datos/**/*.webp
+datos/**/*.heic
+datos/**/*.bmp
+
+# Salidas de la prueba de humo: se regeneran con prueba_pipeline.py
+datos/sintetico_raw/
+datos/sintetico_procesado/
+datos/procesado/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

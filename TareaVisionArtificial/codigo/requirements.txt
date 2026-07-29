@@ -1,0 +1,16 @@
+# Dependencias del proyecto "Recicla bien, clasifica con IA"
+#
+# Instalación recomendada (CPU, sin GPU):
+#   pip install -r requirements.txt
+#
+# Si tienes GPU NVIDIA, instala torch desde el índice oficial de PyTorch
+# siguiendo https://pytorch.org/get-started/locally/ antes de este archivo.
+
+torch>=2.2
+torchvision>=0.17
+pillow>=10.0
+numpy>=1.26
+
+# Opcional: solo si quieres comparar también YOLOv8-cls.
+# Descarga sus pesos desde los servidores de Ultralytics la primera vez.
+# ultralytics>=8.2

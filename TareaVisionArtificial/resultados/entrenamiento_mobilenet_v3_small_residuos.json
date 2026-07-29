@@ -1,0 +1,122 @@
+{
+  "modelo": "mobilenet_v3_small",
+  "clases": [
+    "no_reciclable",
+    "organico",
+    "papel_carton",
+    "plastico"
+  ],
+  "mejor_acc_val": 0.2692,
+  "pesos_preentrenados": false,
+  "todo_entrenable": false,
+  "historial": [
+    {
+      "fase": "cabeza",
+      "epoca": 1,
+      "perdida_train": 1.4187,
+      "acc_train": 0.2538,
+      "perdida_val": 1.3839,
+      "acc_val": 0.2692,
+      "segundos": 1.8
+    },
+    {
+      "fase": "cabeza",
+      "epoca": 2,
+      "perdida_train": 1.3481,
+      "acc_train": 0.3462,
+      "perdida_val": 1.3822,
+      "acc_val": 0.2692,
+      "segundos": 1.3
+    },
+    {
+      "fase": "cabeza",
+      "epoca": 3,
+      "perdida_train": 1.375,
+      "acc_train": 0.3231,
+      "perdida_val": 1.3824,
+      "acc_val": 0.2692,
+      "segundos": 1.3
+    },
+    {
+      "fase": "cabeza",
+      "epoca": 4,
+      "perdida_train": 1.4113,
+      "acc_train": 0.3,
+      "perdida_val": 1.3848,
+      "acc_val": 0.2692,
+      "segundos": 1.7
+    },
+    {
+      "fase": "cabeza",
+      "epoca": 5,
+      "perdida_train": 1.3628,
+      "acc_train": 0.3538,
+      "perdida_val": 1.3854,
+      "acc_val": 0.2692,
+      "segundos": 1.6
+    },
+    {
+      "fase": "cabeza",
+      "epoca": 6,
+      "perdida_train": 1.3594,
+      "acc_train": 0.3462,
+      "perdida_val": 1.3854,
+      "acc_val": 0.2692,
+      "segundos": 1.3
+    },
+    {
+      "fase": "finetune",
+      "epoca": 1,
+      "perdida_train": 1.3647,
+      "acc_train": 0.3385,
+      "perdida_val": 1.3828,
+      "acc_val": 0.2692,
+      "segundos": 1.3
+    },
+    {
+      "fase": "finetune",
+      "epoca": 2,
+      "perdida_train": 1.3502,
+      "acc_train": 0.3923,
+      "perdida_val": 1.3822,
+      "acc_val": 0.2692,
+      "segundos": 1.3
+    },
+    {
+      "fase": "finetune",
+      "epoca": 3,
+      "perdida_train": 1.3231,
+      "acc_train": 0.3385,
+      "perdida_val": 1.3816,
+      "acc_val": 0.2692,
+      "segundos": 1.3
+    },
+    {
+      "fase": "finetune",
+      "epoca": 4,
+      "perdida_train": 1.3611,
+      "acc_train": 0.3308,
+      "perdida_val": 1.3805,
+      "acc_val": 0.2692,
+      "segundos": 1.4
+    },
+    {
+      "fase": "finetune",
+      "epoca": 5,
+      "perdida_train": 1.3569,
+      "acc_train": 0.3154,
+      "perdida_val": 1.3797,
+      "acc_val": 0.2692,
+      "segundos": 1.4
+    },
+    {
+      "fase": "finetune",
+      "epoca": 6,
+      "perdida_train": 1.3434,
+      "acc_train": 0.3231,
+      "perdida_val": 1.3791,
+      "acc_val": 0.2692,
+      "segundos": 1.4
+    }
+  ]
+}

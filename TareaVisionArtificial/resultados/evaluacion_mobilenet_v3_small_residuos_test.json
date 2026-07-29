@@ -1,0 +1,120 @@
+{
+  "checkpoint": "/home/user/DeberIA/TareaVisionArtificial/modelos/mobilenet_v3_small_residuos.pt",
+  "particion": "test",
+  "n_imagenes": 32,
+  "accuracy": 0.25,
+  "f1_macro": 0.1,
+  "f1_ponderado": 0.1,
+  "por_clase": [
+    {
+      "clase": "no_reciclable",
+      "soporte": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "clase": "organico",
+      "soporte": 6,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "clase": "papel_carton",
+      "soporte": 8,
+      "precision": 0.25,
+      "recall": 1.0,
+      "f1": 0.4
+    },
+    {
+      "clase": "plastico",
+      "soporte": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  ],
+  "clases": [
+    "no_reciclable",
+    "organico",
+    "papel_carton",
+    "plastico"
+  ],
+  "matriz_confusion": [
+    [
+      0,
+      0,
+      8,
+      0
+    ],
+    [
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      8,
+      0
+    ],
+    [
+      0,
+      0,
+      10,
+      0
+    ]
+  ],
+  "curva_umbral": [
+    {
+      "umbral": 0.3,
+      "cobertura": 0.0,
+      "acc_en_aceptadas": "-",
+      "enviadas_a_revision": 32
+    },
+    {
+      "umbral": 0.4,
+      "cobertura": 0.0,
+      "acc_en_aceptadas": "-",
+      "enviadas_a_revision": 32
+    },
+    {
+      "umbral": 0.5,
+      "cobertura": 0.0,
+      "acc_en_aceptadas": "-",
+      "enviadas_a_revision": 32
+    },
+    {
+      "umbral": 0.6,
+      "cobertura": 0.0,
+      "acc_en_aceptadas": "-",
+      "enviadas_a_revision": 32
+    },
+    {
+      "umbral": 0.65,
+      "cobertura": 0.0,
+      "acc_en_aceptadas": "-",
+      "enviadas_a_revision": 32
+    },
+    {
+      "umbral": 0.7,
+      "cobertura": 0.0,
+      "acc_en_aceptadas": "-",
+      "enviadas_a_revision": 32
+    },
+    {
+      "umbral": 0.8,
+      "cobertura": 0.0,
+      "acc_en_aceptadas": "-",
+      "enviadas_a_revision": 32
+    },
+    {
+      "umbral": 0.9,
+      "cobertura": 0.0,
+      "acc_en_aceptadas": "-",
+      "enviadas_a_revision": 32
+    }
+  ]
+}
