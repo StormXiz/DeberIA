@@ -1,0 +1,16 @@
+Imagen,Modelo,Latencia (ms),Posición,Clase,Confianza (%),ID ImageNet
+gato_chelsea.jpg,MobileNetV2,100.5,1,Egyptian cat,68.99,n02124075
+gato_chelsea.jpg,MobileNetV2,100.5,2,tabby,12.67,n02123045
+gato_chelsea.jpg,MobileNetV2,100.5,3,tiger cat,10.45,n02123159
+gato_chelsea.jpg,MobileNetV2,100.5,4,lynx,0.85,n02127052
+gato_chelsea.jpg,MobileNetV2,100.5,5,lens cap,0.11,n03657121
+persona_astronauta.jpg,MobileNetV2,99.5,1,jersey,9.02,n03595614
+persona_astronauta.jpg,MobileNetV2,99.5,2,ski,7.1,n04228054
+persona_astronauta.jpg,MobileNetV2,99.5,3,bassoon,4.65,n02804610
+persona_astronauta.jpg,MobileNetV2,99.5,4,football helmet,3.7,n03379051
+persona_astronauta.jpg,MobileNetV2,99.5,5,cocktail shaker,2.25,n03062245
+taza_cafe.jpg,MobileNetV2,88.7,1,espresso,93.74,n07920052
+taza_cafe.jpg,MobileNetV2,88.7,2,chocolate sauce,0.7,n07836838
+taza_cafe.jpg,MobileNetV2,88.7,3,consomme,0.69,n07584110
+taza_cafe.jpg,MobileNetV2,88.7,4,cup,0.44,n07930864
+taza_cafe.jpg,MobileNetV2,88.7,5,eggnog,0.24,n07932039

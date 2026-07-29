@@ -1,0 +1,16 @@
+Imagen,Modelo,Latencia (ms),Posición,Clase,Confianza (%),ID ImageNet
+gato_chelsea.jpg,ResNet50,128.9,1,Egyptian cat,95.7,n02124075
+gato_chelsea.jpg,ResNet50,128.9,2,tiger cat,1.89,n02123159
+gato_chelsea.jpg,ResNet50,128.9,3,tabby,1.75,n02123045
+gato_chelsea.jpg,ResNet50,128.9,4,shower cap,0.4,n04209133
+gato_chelsea.jpg,ResNet50,128.9,5,lynx,0.1,n02127052
+persona_astronauta.jpg,ResNet50,152.2,1,bobsled,29.57,n02860847
+persona_astronauta.jpg,ResNet50,152.2,2,go-kart,12.58,n03444034
+persona_astronauta.jpg,ResNet50,152.2,3,ski,9.55,n04228054
+persona_astronauta.jpg,ResNet50,152.2,4,space shuttle,6.67,n04266014
+persona_astronauta.jpg,ResNet50,152.2,5,shield,4.27,n04192698
+taza_cafe.jpg,ResNet50,127.0,1,espresso,99.18,n07920052
+taza_cafe.jpg,ResNet50,127.0,2,tray,0.2,n04476259
+taza_cafe.jpg,ResNet50,127.0,3,cup,0.2,n07930864
+taza_cafe.jpg,ResNet50,127.0,4,coffee mug,0.12,n03063599
+taza_cafe.jpg,ResNet50,127.0,5,consomme,0.05,n07584110

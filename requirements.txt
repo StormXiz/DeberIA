@@ -1,0 +1,7 @@
+# Versiones con las que se ejecutaron las pruebas del informe (Python 3.11).
+# tensorflow-cpu incluye Keras 3; si se dispone de GPU, sustituir por tensorflow.
+tensorflow-cpu==2.21.0
+streamlit==1.60.0
+numpy==2.4.6
+pandas==3.0.5
+pillow==12.3.0
